@@ -1,19 +1,157 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
- <meta charset="UTF-8">
- <title>여의도 마사지 - 문의</title>
- <meta name="description" content="여의도 마사지에 대한 문의는 어떻게 하나요? 여의도 마사지의 운영시간, 연락처, 위치 및 예약 방법을 확인하세요.">
- <meta name="keywords" content="여의도 마사지 문의, 여의도 마사지 연락처, 여의도 마사지 위치, 여의도 마사지 예약">
- <link rel="canonical" href="https://massage-yeouido-hub.xyz/contact.html">
- <meta property="og:title" content="여의도 마사지 - 문의">
- <meta property="og:description" content="여의도 마사지에 대한 문의는 어떻게 하나요? 여의도 마사지의 운영시간, 연락처, 위치 및 예약 방법을 확인하세요.">
- <meta property="og:url" content="https://massage-yeouido-hub.xyz/contact.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>여의도 마사지 - 문의</title>
+  <meta name="description" content="여의도 마사지에 대한 문의는 어떻게 하나요? 여의도 마사지의 운영시간, 연락처, 위치 및 예약 방법을 확인하세요.">
+  <link rel="canonical" href="https://massage-yeouido-hub.xyz/contact.html">
+  <meta property="og:title" content="여의도 마사지 - 문의">
+  <meta property="og:description" content="여의도 마사지에 대한 문의는 어떻게 하나요? 여의도 마사지의 운영시간, 연락처, 위치 및 예약 방법을 확인하세요.">
+  <meta property="og:url" content="https://massage-yeouido-hub.xyz/contact.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+:root{
+ --primary:#111111;
+ --secondary:#ffff00;
+ --accent:#00ff41;
+ --font-mono:system-ui,monospace,Impact;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+ font-family:var(--font-mono);
+ background:var(--primary);
+ color:var(--secondary);
+ line-height:1.6;
+}
+header{
+ background:var(--primary);
+ padding:48px;
+ border-bottom:3px solid var(--accent);
+}
+nav{
+ display:flex;
+ flex-wrap:wrap;
+ gap:24px;
+}
+nav a{
+ color:var(--secondary);
+ text-decoration:none;
+ font-weight:bold;
+ border:2px solid var(--accent);
+ padding:8px 12px;
+ transform:rotate(-2deg);
+}
+nav a:hover{background:var(--accent);color:var(--primary);}
+#nav-toggle{display:none;}
+label[for="nav-toggle"]{
+ display:none;
+ font-size:2rem;
+ cursor:pointer;
+ color:var(--secondary);
+}
+@media(max-width:768px){
+ label[for="nav-toggle"]{display:block;}
+ nav{
+ flex-direction:column;
+ max-height:0;
+ overflow:hidden;
+ transition:max-height .3s ease;
+ }
+ #nav-toggle:checked + nav{max-height:500px;}
+}
+.m-ico-sj6s{
+ padding:48px;
+ margin:0 -24px;
+ border:3px solid var(--accent);
+ transform:rotate(-1deg);
+}
+.n-nav-lebx{
+ background:var(--primary);
+ padding:32px;
+ margin-top:-40px;
+}
+.k-btn-h6hu{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:32px;
+ margin-top:80px;
+}
+.q-wrap-ivep dl{
+ margin-bottom:24px;
+}
+.r-box-9c9g blockquote{
+ border-left:4px solid var(--accent);
+ padding-left:16px;
+ margin:24px 0;
+ font-style:italic;
+}
+.k-wrap-0le9 table{
+ width:100%;
+ border-collapse:collapse;
+}
+.k-wrap-0le9 th,
+.k-wrap-0le9 td{
+ border:2px solid var(--accent);
+ padding:8px;
+ text-align:center;
+}
+.m-txt-sx88 h2{
+ font-size:2.5rem;
+ margin-bottom:16px;
+ transform:skew(-3deg);
+}
+.x-head-n384 h3{
+ font-size:2rem;
+ margin-top:24px;
+ transform:skew(-2deg);
+}
+.m-hero-3abc footer{
+ background:var(--primary);
+ color:var(--secondary);
+ text-align:center;
+ padding:48px;
+ border-top:3px solid var(--accent);
+}
+.k-grid-px1s .author-block{
+ background:#222222;
+ padding:24px;
+ margin:32px 0;
+ border:2px solid var(--accent);
+}
+</style>
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://massage-yeouido-hub.xyz/images/hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
- <header>
+  <div class="container">
+    <header class="m-txt-sx88">
+ <h1 style="font-size:3rem;letter-spacing:-2px;">여의도 마사지</h1>
+<img src="images/hero.webp" alt="여의도 마사지 메인 이미지" loading="lazy" decoding="async" style="width:100%;max-width:1100px;height:auto;border-radius:14px;margin:28px auto 0;display:block;object-fit:cover">
+ <p style="margin-top:12px;">여의도 지역 유흥·마사지 정보를 한눈에 정리한 허브</p>
+ <input type="checkbox" id="nav-toggle">
+ <label for="nav-toggle">☰ 메뉴</label>
+ <nav>
+ <a href="#massage">여의도 마사지</a>
+ <a href="#shirtsroom">여의도 셔츠룸</a>
+ <a href="#roomsalon">여의도 룸싸롱</a>
+ <a href="#tenpro">여의도 텐프로</a>
+ <a href="#tencafe">여의도 텐카페</a>
+ <a href="#jjumho">여의도 쩜오</a>
+ <a href="#hyperpublic">여의도 하이퍼블릭</a>
+ <a href="#fullsalon">여의도 풀싸롱</a>
+ <a href="#karaoke">여의도 가라오케</a>
+ <a href="#noraebang">여의도 노래방</a>
+ <a href="#bizclub">여의도 비즈니스클럽</a>
+ <a href="#pub">여의도 펍</a>
+ </nav>
+ <div class="author-block k-grid-px1s">
+ <strong>로컬 가이드 민수</strong> – 여의도 유흥·마사지 현장을 5년간 취재해 온 로컬 전문가.
+ </div>
+</header>
+    <main>
+<header>
  <nav>
  <a href="#">홈</a>
  <a href="#">여의도 마사지</a>
@@ -43,5 +181,8 @@
  </form>
  </section>
  </main>
-<footer style="text-align:center;padding:24px 0"><p style="margin-top:16px;font-size:.78rem;opacity:.55"><a href="https://t.me/ghostvesselspace" target="_blank" rel="nofollow noopener" style="color:#94a3b8;text-decoration:none">사이트 렌탈 문의</a> · <a href="mailto:dydrkrtks7@gmail.com" rel="nofollow" style="color:#94a3b8;text-decoration:none">dydrkrtks7@gmail.com</a></p></footer></body>
+<footer style="text-align:center;padding:24px 0"><p style="margin-top:16px;font-size:.78rem;opacity:.55"><a href="https://t.me/ghostvesselspace" target="_blank" rel="nofollow noopener" style="color:#94a3b8;text-decoration:none">사이트 렌탈 문의</a> · <a href="mailto:dydrkrtks7@gmail.com" rel="nofollow" style="color:#94a3b8;text-decoration:none">dydrkrtks7@gmail.com</a></p></footer>
+    </main>
+  </div>
+</body>
 </html>
